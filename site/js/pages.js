@@ -571,8 +571,8 @@ var SOCIRIS = SOCIRIS || {};
         ['Executive dashboard & KPIs', 'MTTR/TTA trend analysis (p95 < 5s)', 'ROI calculator for management', 'Weekly threat landscape reports', 'Compliance posture reporting', 'Board-level security briefings'],
         ['Executive security briefings', 'Board-level reporting', 'ROI analysis & justification', 'Compliance dashboard']) +
       svc('08', I('plug'), 'Integration Hub', 'Every tool, one catalogue, live health',
-        'A declarative catalogue of 67 integrations across SIEM/EDR, SOAR, threat intelligence, vulnerability scanning, cloud posture, host hardening, identity and observability. Each entry records how to detect it, how to invoke it and what compliance evidence it produces; the setup doctor probes them all and the scanner runners normalise ten tools\' outputs into one finding shape.',
-        ['67 tools across 8 categories', 'Live reachability (doctor)', '10 scanner-output parsers', 'Threat-intel enrichment (6 providers)', 'Multi-provider AI router', 'Privacy-safe: nothing leaves without a key'],
+        'A declarative catalogue of 67 integrations across SIEM/EDR, SOAR, threat intelligence, vulnerability scanning, cloud posture, host hardening, identity and observability. Each entry records how to detect it, how to invoke it and what compliance evidence it produces; the setup doctor probes them all, a lock-driven installer provisions the CLI tools in packs, and the scanner runners normalise eleven tools\' outputs into one finding shape.',
+        ['67 tools across 8 categories', 'Live reachability (doctor)', '11 scanner-output parsers incl. Checkov', 'Threat-intel enrichment (6 providers)', 'Multi-provider AI router with rate limiting + guardrails', 'One-command tool installer (tools.lock)', 'Privacy-safe: nothing leaves without a key'],
         ['Vulnerability management', 'Cloud posture', 'Threat-intel enrichment', 'Air-gapped tool audits']) +
       svc('09', I('book-open'), 'Security Knowledgebase', 'Offline knowledge that travels air-gapped',
         'Built-in MITRE ATT&CK (87 techniques), 9 compliance frameworks (133 controls), 15 response runbooks, 32 Sigma detection rules (compiled to 40 Wazuh rules) and a 200-term glossary. Investigation narratives map alerts to techniques, cite a source for every claim and carry the matching runbook — with no network at all.',
@@ -1262,6 +1262,8 @@ var SOCIRIS = SOCIRIS || {};
       '<div style="display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:.75rem"><span class="changelog-badge feature">' + I('zap') + ' Feature</span> Integration Hub: 67 catalogued tools with live health checks, 10 scanner parsers, privacy-safe threat-intel enrichment</div>' +
       '<div style="display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:.75rem"><span class="changelog-badge feature">' + I('zap') + ' Feature</span> SOAR playbooks 5 &rarr; 17, registry-driven dispatch, every playbook linked to a runbook</div>' +
       '<div style="display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:.75rem"><span class="changelog-badge feature">' + I('zap') + ' Feature</span> Alertmanager + 19 SOC-ops alert rules; 4 new Grafana dashboards; JIT privileged access; one-command setup doctor</div>' +
+      '<div style="display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:.75rem"><span class="changelog-badge feature">' + I('zap') + ' Feature</span> Alert mutes with mandatory reason and audit history; detection-health tuning recommendations; ransomware canary tripwire; credential-leak monitor; daily SOC briefing</div>' +
+      '<div style="display:flex;flex-wrap:wrap;gap:.75rem"><span class="changelog-badge feature">' + I('zap') + ' Feature</span> LLM semaphore (per-provider concurrency, RPM, priority); prompt guardrail (secret/PII redaction, injection flagging); Checkov parser; one-command security tool installer</div>' +
       '</div>' +
 
       '<div class="changelog-entry fi" style="margin-bottom:1.5rem">' +
