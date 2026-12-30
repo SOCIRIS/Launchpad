@@ -44,7 +44,15 @@ var SOCIRIS = SOCIRIS || {};
     title: 'SOCIRIS — AI-Powered Security Intelligence Platform',
     desc: 'SOCIRIS — AI-powered autonomous security intelligence platform with context-driven threat detection, OSINT fusion, and SOAR automation.',
     render: function() {
-      return '<section class="hero"><div class="hbg"></div><div class="hero-mesh"></div><div class="ctn">' +
+      var ribbonHidden = false;
+      try { ribbonHidden = localStorage.getItem('sociris_ribbon_v41') === '1'; } catch (e) {}
+      var ribbon = ribbonHidden ? '' :
+        '<div class="fi" id="whats-new-ribbon" style="position:relative;z-index:5;text-align:center;padding:.55rem 2.4rem;font-size:.85rem;color:var(--fg);background:linear-gradient(90deg,rgba(99,102,241,.18),rgba(6,182,212,.18));border-bottom:1px solid var(--bd)">' +
+        '<span class="gt" style="font-weight:700">New in v4.1</span> &nbsp;Integration Hub (67 tools) &middot; 17 SOAR playbooks &middot; offline Security Knowledgebase &middot; signed webhooks ' +
+        '<a href="#/changelog" style="color:var(--sec);font-weight:600;margin-left:.4rem">See what changed &rarr;</a>' +
+        '<button id="ribbon-close" aria-label="Dismiss" style="position:absolute;right:.8rem;top:50%;transform:translateY(-50%);background:none;border:none;color:var(--tm);cursor:pointer;font-size:1rem">&times;</button>' +
+        '</div>';
+      return ribbon + '<section class="hero"><div class="hbg"></div><div class="hero-mesh"></div><div class="ctn">' +
       '<div class="hb">' + I('zap') + ' Next-Gen Security Intelligence</div>' +
       '<h1 class="ht">Intelligent <span class="gt">Security</span><br>For a Safer <span class="gt2">World</span></h1>' +
       '<p class="hs text-shimmer-subtle">SOCIRIS delivers context-driven threat detection, OSINT intelligence fusion, automated incident response, and enterprise-grade security operations — all powered by an AI ensemble engine with a Security Context Graph that remembers.</p>' +
@@ -52,7 +60,7 @@ var SOCIRIS = SOCIRIS || {};
       '<div class="hstats">' +
       '<div class="sc fi stagger-1"><div class="si">' + I('shield-check') + '</div><div><span class="sn">24/7</span><span class="sl">Autonomous Monitoring</span></div></div>' +
       '<div class="sc fi stagger-2"><div class="si">' + I('brain') + '</div><div><span class="sn">95%+</span><span class="sl">Detection Accuracy</span></div></div>' +
-      '<div class="sc fi stagger-3"><div class="si">' + I('layers') + '</div><div><span class="sn">25+</span><span class="sl">Microservices</span></div></div>' +
+      '<div class="sc fi stagger-3"><div class="si">' + I('layers') + '</div><div><span class="sn">37</span><span class="sl">Services</span></div></div>' +
       '<div class="sc fi stagger-4"><div class="si">' + I('globe') + '</div><div><span class="sn">16+</span><span class="sl">OSINT Data Layers</span></div></div>' +
       '</div></div>' +
       '<div class="hero-logo-container"><div class="hero-logo-orbit"><div class="hero-logo-orbit-dot"></div></div><div class="hero-logo-orbit"></div><img src="site/images/sociris-logo-dark.jpeg" alt="SOCIRIS" class="hero-logo-center" id="hero-center-logo"></div>' +
@@ -65,7 +73,7 @@ var SOCIRIS = SOCIRIS || {};
       '<div class="stats-marquee-item"><div class="stats-marquee-value gt2">23s</div><div class="stats-marquee-label">Avg Response Time</div></div>' +
       '<div class="stats-marquee-item"><div class="stats-marquee-value gt">99.7%</div><div class="stats-marquee-label">Alert Coverage</div></div>' +
       '<div class="stats-marquee-item"><div class="stats-marquee-value gt2">93%</div><div class="stats-marquee-label">MTTR Reduction</div></div>' +
-      '<div class="stats-marquee-item"><div class="stats-marquee-value gt">25+</div><div class="stats-marquee-label">Microservices</div></div>' +
+      '<div class="stats-marquee-item"><div class="stats-marquee-value gt">37</div><div class="stats-marquee-label">Services</div></div>' +
       '<div class="stats-marquee-item"><div class="stats-marquee-value gt2">5</div><div class="stats-marquee-label">AI Models</div></div>' +
       '<div class="stats-marquee-item"><div class="stats-marquee-value gt">67</div><div class="stats-marquee-label">Integrations</div></div>' +
       '<div class="stats-marquee-item"><div class="stats-marquee-value gt2">17</div><div class="stats-marquee-label">SOAR Playbooks</div></div>' +
@@ -77,7 +85,7 @@ var SOCIRIS = SOCIRIS || {};
       '<div class="stats-marquee-item"><div class="stats-marquee-value gt2">23s</div><div class="stats-marquee-label">Avg Response Time</div></div>' +
       '<div class="stats-marquee-item"><div class="stats-marquee-value gt">99.7%</div><div class="stats-marquee-label">Alert Coverage</div></div>' +
       '<div class="stats-marquee-item"><div class="stats-marquee-value gt2">93%</div><div class="stats-marquee-label">MTTR Reduction</div></div>' +
-      '<div class="stats-marquee-item"><div class="stats-marquee-value gt">25+</div><div class="stats-marquee-label">Microservices</div></div>' +
+      '<div class="stats-marquee-item"><div class="stats-marquee-value gt">37</div><div class="stats-marquee-label">Services</div></div>' +
       '<div class="stats-marquee-item"><div class="stats-marquee-value gt2">5</div><div class="stats-marquee-label">AI Models</div></div>' +
       '<div class="stats-marquee-item"><div class="stats-marquee-value gt">67</div><div class="stats-marquee-label">Integrations</div></div>' +
       '<div class="stats-marquee-item"><div class="stats-marquee-value gt2">17</div><div class="stats-marquee-label">SOAR Playbooks</div></div>' +
@@ -203,6 +211,8 @@ var SOCIRIS = SOCIRIS || {};
       cta('Ready to Secure Your Future?', 'Join the security intelligence revolution with SOCIRIS.', 'Live Demo', '#/demo', 'Request Demo', 'https://www.linkedin.com/company/sociris/');
     },
     init: function() {
+      var rc = document.getElementById('ribbon-close');
+      if (rc) rc.addEventListener('click', function() { var r = document.getElementById('whats-new-ribbon'); if (r) r.style.display = 'none'; try { localStorage.setItem('sociris_ribbon_v41', '1'); } catch (e) {} });
       SOCIRIS.demo.destroy();
       SOCIRIS.demo.counters();
     }
