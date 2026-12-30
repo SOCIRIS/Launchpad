@@ -23,7 +23,9 @@ SOCIRIS (Security Operations Center Intelligent Response & Intrusion Surveillanc
 - **AI Cascade Architecture** — Lightweight triage model filters 70% of noise, then heavy deep-analysis model produces narrative reasoning chains
 - **CD/CR Closed Loop** — Continuous Detection/Continuous Response transforms a linear pipeline into a self-improving loop
 - **OSINT Intelligence Fusion** — 16+ real-time geospatial data layers fused by an 8-agent AI swarm
-- **SOAR Automation** — 5 automated response playbooks with HITL verification gates
+- **SOAR Automation** — 17 automated response playbooks with HITL verification gates
+- **Integration Hub** — 67 catalogued tools with live health checks, scanner parsers and threat-intel enrichment
+- **Security Knowledgebase** — offline ATT&CK, 9 compliance frameworks, runbooks, Sigma rules, glossary
 - **Multi-Tenant Enterprise** — Schema-per-tenant isolation, RBAC, SOC 2/ISO 27001/GDPR compliance
 
 ---
@@ -36,7 +38,7 @@ SOCIRIS (Security Operations Center Intelligent Response & Intrusion Surveillanc
 | Mission | `#/mission` | Mission statement, strategic pillars, design principles, impact targets, deployment models |
 | Platform | `#/platform` | 7 core capabilities, end-to-end data flow architecture |
 | Solutions | `#/solutions` | Problem/solution comparison, 8 industry verticals, key benefits |
-| Technology | `#/technology` | 6 evolution phases, tech stack, 13 integrations |
+| Technology | `#/technology` | 6 evolution phases, tech stack, interactive simulations |
 | Demo | `#/demo` | Interactive Situation Room with real-time threat feed, AI investigation, SOAR simulation |
 | About | `#/about` | Vision, mission, timeline, core values, platform scale |
 | Contact | `#/contact` | Contact form, FAQ with 8 questions |
@@ -193,7 +195,14 @@ CURRENT (FYP)                          EVOLVED (Commercial)
 
 ## Change Log
 
-### Version 3.0 (Current — Complete Overhaul)
+### Version 4.1 (Current — Reflects the platform)
+- Integrations page now renders the engine's real catalogue: **67 tools in 8 categories**, generated from `core.integrations.catalog` (`site/js/integrations-data.js`); the category filter is wired (it previously did nothing)
+- Demo terminal lists the **17 real SOAR playbooks**; the SOAR builder adds Ransomware and Lateral Movement Containment generated from the playbook YAML
+- Home gains **Integration Hub** and **Security Knowledgebase** capability cards; counters, timeline, Platform services (now 9), System Status, Mission, Solutions and FAQ updated
+- Changelog page gets **v4.1.0 — Hardening & Breadth** at the top
+- Source of truth for the site is now the `sociris` repository (`index.html`, `site/`); this repo remains the GitHub Pages source
+
+### Version 3.0 (Complete Overhaul)
 - Rewrote entire site as single-page application with hash-based router
 - Added 8 pages: Home, Mission, Platform, Solutions, Technology, Demo, About, Contact
 - Built interactive Situation Room demo with real-time threat feed simulation

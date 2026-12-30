@@ -184,7 +184,7 @@ SOCIRIS.sim.terminal = function(containerId) {
     { cmd: '$ sociris threat list --severity critical --limit 3', lines: ['[', '  {"id": "THREAT-847", "type": "brute_force", "source": "185.234.72.x",', '   "asset": "prod-web-03", "confidence": 0.95, "status": "active"},', '  {"id": "THREAT-846", "type": "malware_c2", "source": "91.234.x.x",', '   "asset": "hr-laptop-05", "confidence": 0.97, "status": "contained"},', '  {"id": "THREAT-845", "type": "data_exfil", "source": "10.0.2.30",', '   "asset": "db-cluster-01", "confidence": 0.82, "status": "investigating"}', ']'], prompt: true },
     { cmd: '$ sociris investigate THREAT-847 --cascade', lines: ['[CASCADE] Step 1/6: Alert ingested from Wazuh manager', '[CASCADE] Step 2/6: Context Graph lookup — 3 related incidents found', '[CASCADE] Step 3/6: Triage model — confidence: 72%, escalating', '[CASCADE] Step 4/6: Deep analysis (Ollama Qwen3) — MALICIOUS (95%)', '[CASCADE] Step 5/6: HITL gate — confidence > 95%, auto-execute', '[CASCADE] Step 6/6: Executing playbook block-source-185.234.72.0/24', '', 'Verdict: MALICIOUS | Confidence: 95% | Response: auto-contained', 'Investigation report: INC-2024-1147 saved'], prompt: true },
     { cmd: '$ sociris context-graph query --asset prod-web-03 --depth 3', lines: ['Querying Security Context Graph (Neo4j)...', '', 'Node: prod-web-03 (Production Web Server)', '  ├─ Owner: Platform Team (Jira: PLAT-123)', '  ├─ Classification: Crown Jewel', '  ├─ Blast Radius: 6 dependent services', '  ├─ SOPs: INCIDENT-RESPONSE-WEB-01', '  ├─ Past Incidents: 3 (last 30 days)', '  ├─ Vulnerabilities: 2 (CVE-2024-12345, CVE-2024-10842)', '  └─ Network Segment: DMZ-Production (10.0.1.0/24)', '', 'Related Nodes: [redis-cache-01, api-gateway, cdn-proxy, auth-svc, billing-svc, logging-svc]'], prompt: true },
-    { cmd: '$ sociris soar playbook list', lines: ['5 playbooks loaded:', '', '  1. unauthorized_face    [ACTIVE]  Trigger: Face Recognition  HITL: required', '  2. anomalous_behavior   [ACTIVE]  Trigger: UEBA             HITL: auto (>95%)', '  3. unauthorized_access  [ACTIVE]  Trigger: Wazuh             HITL: required', '  4. malware_detection    [ACTIVE]  Trigger: File Hash         HITL: auto (>95%)', '  5. asset_anomaly        [ACTIVE]  Trigger: Traccar GPS       HITL: notify', '', 'Use "sociris soar execute <playbook> --alert <id>" to run'], prompt: true }
+{ cmd: '$ sociris soar playbook list', lines: ["17 playbooks loaded:", "", "   1. credential_compromise_response [CRITICAL] trigger: T1078, T1078.002 HITL", "   2. data_exfiltration_response     [CRITICAL] trigger: T1041, T1048   auto", "   3. lateral_movement_containment   [CRITICAL] trigger: T1021, T1021.002 auto", "   4. malware_detection              [CRITICAL] trigger: T1059, T1204   auto", "   5. ransomware_containment         [CRITICAL] trigger: T1486, T1490   auto", "   6. vulnerability_remediate        [CRITICAL] trigger: T1190          HITL", "   7. web_exploit_response           [CRITICAL] trigger: T1190, T1059   HITL", "   8. cloud_posture_remediate        [HIGH    ] trigger: T1562, T1098   auto", "   9. persistence_removal            [HIGH    ] trigger: T1543, T1547   HITL", "  10. phishing_response              [HIGH    ] trigger: T1566, T1566.001 HITL", "  11. unauthorized_access            [HIGH    ] trigger: T1110, T1078   HITL", "  12. unauthorized_face              [HIGH    ] trigger: policy         HITL", "  13. anomalous_behavior             [MEDIUM  ] trigger: T1078, T1114   HITL", "  14. asset_anomaly                  [MEDIUM  ] trigger: policy         HITL", "  15. geofence_violation_response    [MEDIUM  ] trigger: policy         HITL", "  16. insider_threat_response        [MEDIUM  ] trigger: T1078, T1114   HITL", "  17. threat_intel_enrichment        [MEDIUM  ] trigger: policy         auto", "", "Registry: soar-playbooks/*.yaml  (all valid, all linked to runbooks)"] }
   ];
 
   var currentScript = 0;
@@ -499,6 +499,134 @@ SOCIRIS.sim.soarBuilder = function(containerId) {
         { name: 'Isolate Endpoint', type: 'respond', auto: true },
         { name: 'Generate IOC Report', type: 'report', auto: true }
       ]
+    },
+    /* generated: real containment playbooks from soar-playbooks/*.yaml (scripts/build-showcase-integrations.py) */
+    "Ransomware Containment": {
+          "trigger": "ransomware indicators",
+          "mitre": "T1486, T1490, T1485",
+          "steps": [
+                {
+                      "name": "Isolate affected host",
+                      "type": "respond",
+                      "auto": true
+                },
+                {
+                      "name": "Block SMB and share access",
+                      "type": "respond",
+                      "auto": true
+                },
+                {
+                      "name": "Snapshot host for forensics",
+                      "type": "enrich",
+                      "auto": true
+                },
+                {
+                      "name": "Identify patient zero",
+                      "type": "enrich",
+                      "auto": true
+                },
+                {
+                      "name": "Enumerate affected hosts",
+                      "type": "enrich",
+                      "auto": true
+                },
+                {
+                      "name": "Block C2 and leak infrastructure",
+                      "type": "respond",
+                      "auto": true
+                },
+                {
+                      "name": "Verify backup integrity",
+                      "type": "hitl",
+                      "auto": false
+                },
+                {
+                      "name": "Disable compromised accounts",
+                      "type": "respond",
+                      "auto": false
+                },
+                {
+                      "name": "Declare major incident",
+                      "type": "report",
+                      "auto": true
+                },
+                {
+                      "name": "Page on-call and executives",
+                      "type": "notify",
+                      "auto": true
+                },
+                {
+                      "name": "Check for data theft before encryption",
+                      "type": "enrich",
+                      "auto": true
+                },
+                {
+                      "name": "Record evidence package",
+                      "type": "report",
+                      "auto": true
+                }
+          ]
+    },
+    "Lateral Movement Containment": {
+          "trigger": "lateral movement",
+          "mitre": "T1021, T1021.002, T1550",
+          "steps": [
+                {
+                      "name": "Isolate source and destination hosts",
+                      "type": "respond",
+                      "auto": true
+                },
+                {
+                      "name": "Build movement timeline",
+                      "type": "enrich",
+                      "auto": true
+                },
+                {
+                      "name": "Identify credential or ticket in use",
+                      "type": "enrich",
+                      "auto": true
+                },
+                {
+                      "name": "Disable compromised accounts",
+                      "type": "respond",
+                      "auto": true
+                },
+                {
+                      "name": "Rotate Kerberos tickets",
+                      "type": "respond",
+                      "auto": true
+                },
+                {
+                      "name": "Block workstation-to-workstation remote services",
+                      "type": "respond",
+                      "auto": true
+                },
+                {
+                      "name": "Assess reach to crown jewels",
+                      "type": "enrich",
+                      "auto": true
+                },
+                {
+                      "name": "Remove tooling transferred",
+                      "type": "respond",
+                      "auto": true
+                },
+                {
+                      "name": "Create incident",
+                      "type": "report",
+                      "auto": true
+                },
+                {
+                      "name": "Rotate tier credentials",
+                      "type": "respond",
+                      "auto": false
+                },
+                {
+                      "name": "Notify",
+                      "type": "notify",
+                      "auto": true
+                }
+          ]
     }
   };
 
@@ -630,7 +758,7 @@ SOCIRIS.sim.archExplorer = function(containerId) {
     { name: 'Security', color: 'var(--ok)', services: [
       { name: 'wazuh', port: ':1514/:5601', tech: 'Wazuh Manager + Dashboard', desc: 'HIDS with 3 agents. Security Events, MITRE ATT&CK mapping, File Integrity, Vulnerability Detection, PCI/HIPAA/NIST compliance.' },
       { name: 'misp', port: ':8090', tech: 'MISP Threat Intel', desc: 'Threat intelligence platform. Events, attributes/IOCs, correlation graphs, galaxies, sharing feeds.' },
-      { name: 'shuffle', port: ':3001', tech: 'Shuffle SOAR', desc: 'Drag-and-drop workflow canvas. 5 playbooks: unauthorized_face, anomalous_behavior, unauthorized_access, malware_detection, asset_anomaly.' },
+      { name: 'shuffle', port: ':3001', tech: 'Shuffle SOAR', desc: 'Drag-and-drop workflow canvas. 17 playbooks driven by the SOCIRIS registry.' },
       { name: 'thehive', port: ':9000', tech: 'TheHive Case Management', desc: 'Analyst case board. Alert queue, tasks, observables, severity/TLP tags, activity stream.' },
       { name: 'cortex', port: ':9001', tech: 'Cortex Analyzer', desc: 'Observable enrichment engine. Analyzers for DNS, IP, URL, hash, domain. Job results for TheHive.' },
       { name: 'traccar', port: ':8082', tech: 'Traccar GPS Server', desc: 'GPS tracking with Leaflet map. Live device markers, geofences, device sidebar, replay/reporting.' },

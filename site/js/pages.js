@@ -67,7 +67,9 @@ var SOCIRIS = SOCIRIS || {};
       '<div class="stats-marquee-item"><div class="stats-marquee-value gt2">93%</div><div class="stats-marquee-label">MTTR Reduction</div></div>' +
       '<div class="stats-marquee-item"><div class="stats-marquee-value gt">25+</div><div class="stats-marquee-label">Microservices</div></div>' +
       '<div class="stats-marquee-item"><div class="stats-marquee-value gt2">5</div><div class="stats-marquee-label">AI Models</div></div>' +
-      '<div class="stats-marquee-item"><div class="stats-marquee-value gt">13</div><div class="stats-marquee-label">Integrations</div></div>' +
+      '<div class="stats-marquee-item"><div class="stats-marquee-value gt">67</div><div class="stats-marquee-label">Integrations</div></div>' +
+      '<div class="stats-marquee-item"><div class="stats-marquee-value gt2">17</div><div class="stats-marquee-label">SOAR Playbooks</div></div>' +
+      '<div class="stats-marquee-item"><div class="stats-marquee-value gt">87</div><div class="stats-marquee-label">ATT&CK Techniques</div></div>' +
       '<div class="stats-marquee-item"><div class="stats-marquee-value gt2">16+</div><div class="stats-marquee-label">OSINT Layers</div></div>' +
       '<div class="stats-marquee-item"><div class="stats-marquee-value gt">8</div><div class="stats-marquee-label">AI Swarm Agents</div></div>' +
       '<div class="stats-marquee-item"><div class="stats-marquee-value gt2">6</div><div class="stats-marquee-label">Evolution Phases</div></div>' +
@@ -77,7 +79,9 @@ var SOCIRIS = SOCIRIS || {};
       '<div class="stats-marquee-item"><div class="stats-marquee-value gt2">93%</div><div class="stats-marquee-label">MTTR Reduction</div></div>' +
       '<div class="stats-marquee-item"><div class="stats-marquee-value gt">25+</div><div class="stats-marquee-label">Microservices</div></div>' +
       '<div class="stats-marquee-item"><div class="stats-marquee-value gt2">5</div><div class="stats-marquee-label">AI Models</div></div>' +
-      '<div class="stats-marquee-item"><div class="stats-marquee-value gt">13</div><div class="stats-marquee-label">Integrations</div></div>' +
+      '<div class="stats-marquee-item"><div class="stats-marquee-value gt">67</div><div class="stats-marquee-label">Integrations</div></div>' +
+      '<div class="stats-marquee-item"><div class="stats-marquee-value gt2">17</div><div class="stats-marquee-label">SOAR Playbooks</div></div>' +
+      '<div class="stats-marquee-item"><div class="stats-marquee-value gt">87</div><div class="stats-marquee-label">ATT&CK Techniques</div></div>' +
       '<div class="stats-marquee-item"><div class="stats-marquee-value gt2">16+</div><div class="stats-marquee-label">OSINT Layers</div></div>' +
       '</div></section>' +
 
@@ -101,7 +105,9 @@ var SOCIRIS = SOCIRIS || {};
       '<div class="feature-showcase-card fi"><div class="fsc-header"><div class="fsc-icon c1">' + I('eye') + '</div><div><h3>Smart Surveillance</h3><div class="fsc-stat c1">' + I('camera') + ' Real-Time</div></div></div><p>FaceNet + MTCNN facial recognition with real-time video analytics, multi-camera coordination, behavior analysis, and biometric access control across all perimeters. Traccar GPS integration for asset tracking.</p><div class="tech-badge-grid">' + ['FaceNet', 'MTCNN', 'Traccar GPS', 'Computer Vision', 'Biometrics'].map(function(t) { return '<span class="tech-badge">' + I('cpu') + ' ' + t + '</span>'; }).join('') + '</div></div>' +
       '<div class="feature-showcase-card fi"><div class="fsc-header"><div class="fsc-icon c6">' + I('shield-alert') + '</div><div><h3>Threat Detection</h3><div class="fsc-stat c6">' + I('brain') + ' AI Ensemble</div></div></div><p>Ensemble AI models — LSTM (30%), SVM (20%), Isolation Forest (20%), UEBA (15%), Threat Intel (15%) with AI cascade architecture: lightweight triage filters 70% noise in <100ms, then deep analysis with Ollama Qwen3.</p><div class="tech-badge-grid">' + ['LSTM', 'SVM', 'Isolation Forest', 'UEBA', 'Ollama', 'Qwen3'].map(function(t) { return '<span class="tech-badge">' + I('cpu') + ' ' + t + '</span>'; }).join('') + '</div></div>' +
       '<div class="feature-showcase-card fi"><div class="fsc-header"><div class="fsc-icon c2">' + I('radar') + '</div><div><h3>OSINT Fusion</h3><div class="fsc-stat c2">' + I('globe') + ' 16+ Layers</div></div></div><p>16+ geospatial data layers, RECON toolkit, 8-agent AI swarm, crypto wallet tracing, absence-as-signal intelligence, OpenSky ADS-B flights, maritime AIS, seismic monitoring, conflict zone tracking, and more.</p><div class="tech-badge-grid">' + ['OpenSky', 'AIS Maritime', 'USGS', 'NASA FIRMS', 'NOAA', 'BGP'].map(function(t) { return '<span class="tech-badge">' + I('globe') + ' ' + t + '</span>'; }).join('') + '</div></div>' +
-      '<div class="feature-showcase-card fi"><div class="fsc-header"><div class="fsc-icon c4">' + I('workflow') + '</div><div><h3>SOAR Automation</h3><div class="fsc-stat c4">' + I('zap') + ' 5 Playbooks</div></div></div><p>5 automated response playbooks with HITL verification gates: confidence >95% auto-execute, 70-95% one-click approval, <70% needs-data. Shuffle + TheHive + Cortex integration for full orchestration.</p><div class="tech-badge-grid">' + ['Shuffle', 'TheHive', 'Cortex', 'HITL', 'Shadow Mode', 'CD/CR'].map(function(t) { return '<span class="tech-badge">' + I('shield') + ' ' + t + '</span>'; }).join('') + '</div></div>' +
+      '<div class="feature-showcase-card fi"><div class="fsc-header"><div class="fsc-icon c4">' + I('workflow') + '</div><div><h3>SOAR Automation</h3><div class="fsc-stat c4">' + I('zap') + ' 17 Playbooks</div></div></div><p>17 automated response playbooks with HITL verification gates — from brute force and phishing to ransomware containment, lateral movement and data exfiltration: confidence >95% auto-execute, 70-95% one-click approval, <70% needs-data. Shuffle + TheHive + Cortex integration for full orchestration.</p><div class="tech-badge-grid">' + ['Shuffle', 'TheHive', 'Cortex', 'HITL', 'Shadow Mode', 'CD/CR'].map(function(t) { return '<span class="tech-badge">' + I('shield') + ' ' + t + '</span>'; }).join('') + '</div></div>' +
+      '<div class="feature-showcase-card fi"><div class="fsc-header"><div class="fsc-icon c2">' + I('plug') + '</div><div><h3>Integration Hub</h3><div class="fsc-stat c2">' + I('plug') + ' 67 Tools</div></div></div><p>One catalogue for every tool SOCIRIS talks to — SIEM/EDR, SOAR, threat intel, vulnerability scanners, cloud posture, identity and observability — each with a live reachability check, normalised scanner parsers (Trivy, Grype, Nuclei, Prowler, ZAP, YARA…) and privacy-safe threat-intel enrichment across VirusTotal, AbuseIPDB, OTX, Shodan and GreyNoise.</p><div class="tech-badge-grid">' + ['Trivy', 'Nuclei', 'Prowler', 'VirusTotal', 'Velociraptor', 'GoPhish'].map(function(t) { return '<span class="tech-badge">' + I('plug') + ' ' + t + '</span>'; }).join('') + '</div></div>' +
+      '<div class="feature-showcase-card fi"><div class="fsc-header"><div class="fsc-icon c3">' + I('book-open') + '</div><div><h3>Security Knowledgebase</h3><div class="fsc-stat c3">' + I('book-open') + ' Offline</div></div></div><p>Built-in, air-gapped-ready knowledge: 87 MITRE ATT&CK techniques, 9 compliance frameworks (SOC 2, ISO 27001, NIST CSF, PCI DSS, HIPAA, CIS, CMMC, FedRAMP), 15 step-by-step response runbooks, 16 Sigma detection rules and a 143-term glossary. Every investigation cites its evidence and carries its runbook.</p><div class="tech-badge-grid">' + ['MITRE ATT&CK', 'SOC 2', 'NIST CSF', 'Sigma', 'Runbooks', 'Glossary'].map(function(t) { return '<span class="tech-badge">' + I('book-open') + ' ' + t + '</span>'; }).join('') + '</div></div>' +
       '<div class="feature-showcase-card fi"><div class="fsc-header"><div class="fsc-icon c3">' + I('database') + '</div><div><h3>Context Graph</h3><div class="fsc-stat c3">' + I('git-branch') + ' Neo4j / AGE</div></div></div><p>Security Context Graph that enriches every alert with asset topology, ownership, blast radius, SOPs, investigation history, behavioral baselines, and temporal context. Federated queries across Wazuh, MISP, and OpenSearch.</p><div class="tech-badge-grid">' + ['Neo4j', 'Apache AGE', 'Wazuh', 'MISP', 'OpenSearch', 'PostgreSQL'].map(function(t) { return '<span class="tech-badge">' + I('database') + ' ' + t + '</span>'; }).join('') + '</div></div>' +
       '<div class="feature-showcase-card fi"><div class="fsc-header"><div class="fsc-icon c5">' + I('building-2') + '</div><div><h3>Enterprise Multi-Tenancy</h3><div class="fsc-stat c5">' + I('users') + ' SOC 2 / ISO 27001</div></div></div><p>Schema-per-tenant isolation, 5-role RBAC, white-label branding for MSSPs. Built-in compliance engines for SOC 2, ISO 27001, GDPR with automated DSAR workflows, right-to-erasure, and evidence collection.</p><div class="tech-badge-grid">' + ['SOC 2', 'ISO 27001', 'GDPR', 'RBAC', 'DSAR', 'Multi-Tenant'].map(function(t) { return '<span class="tech-badge">' + I('lock') + ' ' + t + '</span>'; }).join('') + '</div></div>' +
       '</div></div></section>' +
@@ -121,7 +127,7 @@ var SOCIRIS = SOCIRIS || {};
       '<div class="qc fi hover-lift" onclick="location.hash=\'#/platform\'"><div class="qci c1">' + I('brain') + '</div><h3>Context-Driven Detection</h3><p>Security Context Graph with CD/CR closed loop — every alert enriched with asset, identity, and threat intel context. Not a score. A reasoning chain with narrative explanations.</p><span class="la">' + I('arrow-right') + '</span></div>' +
       '<div class="qc fi hover-lift" onclick="location.hash=\'#/technology\'"><div class="qci c2">' + I('map') + '</div><h3>OSINT Intelligence Fusion</h3><p>16+ real-time geospatial layers, sanctions screening, CVE analysis, crypto wallet tracing, and absence-as-signal detection fused by 8-agent AI swarm.</p><span class="la">' + I('arrow-right') + '</span></div>' +
       '<div class="qc fi hover-lift" onclick="location.hash=\'#/solutions\'"><div class="qci c4">' + I('building-2') + '</div><h3>Enterprise Multi-Tenancy</h3><p>SOC 2, ISO 27001, GDPR compliance with schema-per-tenant isolation, RBAC, and white-label branding for MSSPs worldwide.</p><span class="la">' + I('arrow-right') + '</span></div>' +
-      '<div class="qc fi hover-lift" onclick="location.hash=\'#/solutions\'"><div class="qci c5">' + I('puzzle') + '</div><h3>Plugin Ecosystem</h3><p>13 pre-built integrations (Splunk, CrowdStrike, Palo Alto), community detection rules, webhook marketplace, and GraphQL API for custom workflows.</p><span class="la">' + I('arrow-right') + '</span></div>' +
+      '<div class="qc fi hover-lift" onclick="location.hash=\'#/solutions\'"><div class="qci c5">' + I('puzzle') + '</div><h3>Plugin Ecosystem</h3><p>67 catalogued integrations — Wazuh, Shuffle, TheHive, MISP, Trivy, Prowler, VirusTotal and more — with live health checks, signed webhooks, and a GraphQL API for custom workflows.</p><span class="la">' + I('arrow-right') + '</span></div>' +
       '<div class="qc fi hover-lift" onclick="location.hash=\'#/technology\'"><div class="qci c3">' + I('shield') + '</div><h3>Deployment Freedom</h3><p>SaaS cloud, self-hosted Docker/K8s, air-gapped for government/defense with local LLM via Ollama, or edge sensors for remote sites. Your data, your choice.</p><span class="la">' + I('arrow-right') + '</span></div>' +
       '<div class="qc fi hover-lift" onclick="location.hash=\'#/platform\'"><div class="qci c6">' + I('users') + '</div><h3>Analyst Empowerment</h3><p>Investigation replay, reasoning chain explorer, AI coaching scenarios, skill gap analysis — junior analysts operate at senior levels within months.</p><span class="la">' + I('arrow-right') + '</span></div>' +
       '</div></div></section>' +
@@ -251,7 +257,7 @@ var SOCIRIS = SOCIRIS || {};
       '<div class="ti"><div class="tm">' + I('globe') + '</div><div class="td">Early 2025</div><h4>Phase 2 — OSINT Intelligence Fusion</h4><p>16+ geospatial layers (flights, maritime, seismic, fires, space weather, conflict zones), RECON toolkit, 8-agent AI swarm, absence-as-signal, messaging interface.</p></div>' +
       '<div class="ti"><div class="tm">' + I('building-2') + '</div><div class="td">Mid 2025</div><h4>Phase 3 — Enterprise Platform</h4><p>Multi-tenancy (schema-per-tenant, RBAC), SOC 2/ISO 27001/GDPR compliance engines, data platform, HA/DR, edge sensors, air-gapped deployment.</p></div>' +
       '<div class="ti"><div class="tm">' + I('file-text') + '</div><div class="td">Late 2025</div><h4>Phase 4 — Intelligence Products</h4><p>Investigation reports, executive dashboard, analyst upskilling engine, threat intel reports, ROI calculator.</p></div>' +
-      '<div class="ti"><div class="tm">' + I('rocket') + '</div><div class="td">2026</div><h4>Phase 5 — Ecosystem + Community</h4><p>Plugin marketplace (13 integrations), GraphQL API, community hub, webhook system, Python/Go SDKs.</p></div>' +
+      '<div class="ti"><div class="tm">' + I('rocket') + '</div><div class="td">2026</div><h4>Phase 5 — Ecosystem + Community</h4><p>67-tool Integration Hub, GraphQL API, community hub, signed webhook system, Python/Go SDKs.</p></div>' +
       '</div></div></div></section>' +
 
       '<section class="sec"><div class="ctn"><div class="sh"><span class="slb">' + I('heart') + ' Core Values</span><h2>What We Stand For</h2></div><div class="cg3">' +
@@ -267,7 +273,7 @@ var SOCIRIS = SOCIRIS || {};
       '<div class="cg4">' +
       '<div class="cd fi hover-lift" style="text-align:center"><div class="number-highlight gt" data-count="25" data-suffix="+">0</div><h3>Microservices</h3><p>Containerized across 3 network tiers</p></div>' +
       '<div class="cd fi hover-lift" style="text-align:center"><div class="number-highlight gt2" data-count="5" data-suffix="">0</div><h3>AI Models</h3><p>Weighted ensemble with cascade architecture</p></div>' +
-      '<div class="cd fi hover-lift" style="text-align:center"><div class="number-highlight gt" data-count="13" data-suffix="">0</div><h3>Integrations</h3><p>Pre-built connectors in marketplace</p></div>' +
+      '<div class="cd fi hover-lift" style="text-align:center"><div class="number-highlight gt" data-count="67" data-suffix="">0</div><h3>Integrations</h3><p>Catalogued tools with live health checks</p></div>' +
       '<div class="cd fi hover-lift" style="text-align:center"><div class="number-highlight gt2" data-count="4" data-suffix="">0</div><h3>Deployment Models</h3><p>SaaS, Self-hosted, Air-gapped, Edge</p></div>' +
       '</div></div></section>' +
 
@@ -310,7 +316,7 @@ var SOCIRIS = SOCIRIS || {};
       '<div class="mission-grid">' +
       missionCard(I('brain'), 'c1', 'AI-Native Intelligence', 'Replace static rules with a reasoning engine. Every alert is investigated by an AI cascade (triage → deep analysis → HITL verification), producing narrative reasoning chains — not just numeric scores. The Security Context Graph gives the AI organizational memory that improves with every investigation.') +
       missionCard(I('globe'), 'c2', 'Universal OSINT Fusion', 'Democratize access to open-source intelligence. 16+ real-time geospatial data layers (flights, maritime, seismic, fires, space weather, conflict zones, BGP health), sanctions screening, CVE analysis, and crypto tracing — all fused by an 8-agent AI swarm and accessible via a Situation Room dashboard.') +
-      missionCard(I('shield'), 'c4', 'Autonomous Response', 'Close the loop from detection to response in seconds, not minutes. Five automated SOAR playbooks with human-in-the-loop verification gates ensure that auto-response never executes without proper oversight. Shadow mode validates new detections before they go live.') +
+      missionCard(I('shield'), 'c4', 'Autonomous Response', 'Close the loop from detection to response in seconds, not minutes. Seventeen automated SOAR playbooks with human-in-the-loop verification gates ensure that auto-response never executes without proper oversight. Shadow mode validates new detections before they go live.') +
       missionCard(I('building-2'), 'c5', 'Enterprise Architecture', 'Multi-tenant platform with schema-per-tenant isolation, RBAC, and white-label branding. Built-in compliance engines for SOC 2, ISO 27001, and GDPR with automated evidence collection and DSAR workflows. HA/DR with RTO < 15min targets.') +
       missionCard(I('lock'), 'c6', 'Deployment Freedom', 'No vendor lock-in. Deploy SOCIRIS as SaaS, self-hosted via Docker Compose or Helm chart, air-gapped for government/defense (with local LLM via Ollama), or as edge sensors for remote sites. Your data, your infrastructure, your choice.') +
       missionCard(I('users'), 'c3', 'Analyst Empowerment', 'SOCIRIS does not replace analysts — it amplifies them. Investigation replay, reasoning chain explorer, training scenarios with AI coaching, and skill gap analysis help junior analysts operate at senior levels within months.') +
@@ -539,8 +545,8 @@ var SOCIRIS = SOCIRIS || {};
         ['16+ geospatial data layers (toggleable)', '8-agent AI swarm architecture', 'RECON toolkit (port scan, DNS, SSL, JWT)', 'Crypto wallet tracing (BTC + ETH + OFAC)', 'Absence-as-signal detection', 'Attack surface discovery (26 passive sources)'],
         ['Geopolitical risk monitoring', 'Attack surface management', 'Threat actor profiling', 'Sanctions screening (OFAC SDN)']) +
       svc('04', I('workflow'), 'SOAR Automation', 'Automated incident response with human-in-the-loop',
-        'Five automated response playbooks (unauthorized face, anomalous behavior, unauthorized access, malware, asset anomaly) with HITL verification gates: confidence >95% auto-execute, 70-95% one-click approval, <70% needs-data. Shuffle + TheHive + Cortex integration.',
-        ['5 automated response playbooks', 'HITL verification gates (3 tiers)', 'Shadow mode detection validation', 'Shuffle + TheHive + Cortex integration', 'Context-aware response orchestration', 'Smart source fallback on failure'],
+        'Seventeen automated response playbooks — unauthorized face and access, anomalous behavior, malware, asset anomaly, ransomware containment, lateral movement containment, data exfiltration, phishing, account compromise, persistence removal, web exploit, cloud posture, KEV remediation, insider threat and geofence response — each linked to a runbook, with HITL verification gates: confidence >95% auto-execute, 70-95% one-click approval, <70% needs-data. Shuffle + TheHive + Cortex integration.',
+        ['17 automated response playbooks', 'Every playbook linked to a runbook', 'HITL verification gates (3 tiers)', 'Shadow mode detection validation', 'Shuffle + TheHive + Cortex integration', 'Context-aware response orchestration', 'Smart source fallback on failure'],
         ['Automated threat containment', 'Incident response orchestration', 'Alert triage automation', 'Evidence chain management']) +
       svc('05', I('layout-dashboard'), 'Security Context Graph', 'Organizational memory for every alert',
         'Security Context Graph (Neo4j or PostgreSQL + Apache AGE) that enriches alerts with asset topology, ownership, blast radius, SOPs, investigation history, behavioral baselines, and temporal context. Federated query layer across Wazuh, MISP, and OpenSearch.',
@@ -554,6 +560,14 @@ var SOCIRIS = SOCIRIS || {};
         'Executive dashboard with MTTR trend, TTA p95, alert coverage, detection compression rate, proactive/reactive ratio, risk posture by business unit, and ROI calculator. Weekly threat landscape reports. SOC 2/ISO 27001/GDPR compliance posture.',
         ['Executive dashboard & KPIs', 'MTTR/TTA trend analysis (p95 < 5s)', 'ROI calculator for management', 'Weekly threat landscape reports', 'Compliance posture reporting', 'Board-level security briefings'],
         ['Executive security briefings', 'Board-level reporting', 'ROI analysis & justification', 'Compliance dashboard']) +
+      svc('08', I('plug'), 'Integration Hub', 'Every tool, one catalogue, live health',
+        'A declarative catalogue of 67 integrations across SIEM/EDR, SOAR, threat intelligence, vulnerability scanning, cloud posture, host hardening, identity and observability. Each entry records how to detect it, how to invoke it and what compliance evidence it produces; the setup doctor probes them all and the scanner runners normalise ten tools\' outputs into one finding shape.',
+        ['67 tools across 8 categories', 'Live reachability (doctor)', '10 scanner-output parsers', 'Threat-intel enrichment (6 providers)', 'Multi-provider AI router', 'Privacy-safe: nothing leaves without a key'],
+        ['Vulnerability management', 'Cloud posture', 'Threat-intel enrichment', 'Air-gapped tool audits']) +
+      svc('09', I('book-open'), 'Security Knowledgebase', 'Offline knowledge that travels air-gapped',
+        'Built-in MITRE ATT&CK (87 techniques), 9 compliance frameworks (133 controls), 15 response runbooks, 16 Sigma detection rules and a 143-term glossary. Investigation narratives map alerts to techniques, cite a source for every claim and carry the matching runbook — with no network at all.',
+        ['87 ATT&CK techniques, 14 tactics', 'SOC 2, ISO 27001, NIST CSF, 800-53, PCI DSS, HIPAA, CIS, CMMC, FedRAMP', '15 runbooks linked to playbooks', '16 Sigma rules (exportable)', 'Evidence-cited narratives', 'Zero network dependency'],
+        ['Compliance gap analysis', 'Analyst upskilling', 'Air-gapped detection', 'Audit-ready evidence']) +
       '</div></section>' +
 
       '<section class="sec sec-alt"><div class="ctn"><div class="sh"><span class="slb">' + I('git-branch') + ' Data Flow</span><h2>End-to-End <span class="gt">Pipeline</span></h2></div>' +
@@ -623,7 +637,7 @@ var SOCIRIS = SOCIRIS || {};
       '<div class="cd fi"><div class="ci c4">' + I('shield-check') + '</div><h3>Enterprise Compliance</h3><p>SOC 2, ISO 27001, GDPR compliance built-in with automated DSAR workflows and evidence collection.</p></div>' +
       '<div class="cd fi"><div class="ci c1">' + I('zap') + '</div><h3>Sub-30s Response</h3><p>Automated SOAR playbooks with HITL gates for rapid, verified threat containment.</p></div>' +
       '<div class="cd fi"><div class="ci c3">' + I('bar-chart-3') + '</div><h3>Scalable Multi-Tenant</h3><p>Schema-per-tenant isolation with 5-role RBAC. White-label for MSSPs.</p></div>' +
-      '<div class="cd fi"><div class="ci c5">' + I('puzzle') + '</div><h3>Plugin Ecosystem</h3><p>13 pre-built integrations plus community detection rules, webhooks, and GraphQL API.</p></div>' +
+      '<div class="cd fi"><div class="ci c5">' + I('puzzle') + '</div><h3>Integration Hub</h3><p>67 catalogued integrations with live health checks, plus community detection rules, signed webhooks, and GraphQL API.</p></div>' +
       '</div></div></section>' +
 
       cta('Ready to Transform Your Security?', 'Join organizations across every sector in securing operations with SOCIRIS.', 'Live Demo', '#/demo', 'Contact Sales', '#/contact');
@@ -791,7 +805,7 @@ var SOCIRIS = SOCIRIS || {};
       pc('p2', 'Phase 2 — OSINT Intelligence Fusion', 'OSINT Collection Pipeline (priority sources, caching, fallback), 16+ geospatial layers (flights, maritime, seismic, fires, space weather, conflict zones, BGP), RECON Toolkit (port scan, DNS, SSL, JWT, GraphQL), 8-agent AI swarm, absence-as-signal detector, messaging-to-agent interface (6 channels).', 'OSINT', 'geospatial', 'RECON', 'AI swarm', 'absence-detect', 'messaging', 'Telegram', 'Slack') +
       pc('p3', 'Phase 3 — Enterprise Platform', 'Multi-tenancy (schema-per-tenant, 5 RBAC roles, 3 plans), Compliance (SOC 2, ISO 27001, GDPR with DSAR), Data Platform (SchemaRegistry, DataCatalog, DataLineageTracker), HA/DR (BackupService, HealthMonitor), Edge Sensors + AutoScaler, Air-Gapped deployment config.', 'multi-tenant', 'RBAC', 'SOC 2', 'ISO 27001', 'GDPR', 'auto-scaler', 'air-gapped') +
       pc('p4', 'Phase 4 — Intelligence Products', 'Investigation reports (evidence chains, MITRE mapping, similar incidents, Markdown + HTML export), Executive Dashboard (MTTR trend, TTA p95, alert coverage, ROI calculator), Analyst Upskilling Engine (investigation replay, 5 training scenarios, skill gap analysis), Threat Intel Reports (weekly, CVE, geopolitical).', 'reports', 'MITRE', 'executive', 'upskilling', 'threat-actor', 'geopolitical', 'ROI') +
-      pc('p5', 'Phase 5 — Ecosystem + Community', 'Plugin Marketplace (13 integrations: Splunk, CrowdStrike, Palo Alto, etc.), Webhook system (HMAC-SHA256 signed), GraphQL API (11 types, 13 queries, 6 mutations, 3 subscriptions), Community Hub (5 default detection rules with voting, OSINT feed registry).', 'marketplace', 'webhooks', 'GraphQL', 'community', '13-plugins', 'detection-rules') +
+      pc('p5', 'Phase 5 — Ecosystem + Community', 'Integration Hub (67 catalogued tools with live reachability), Webhook engine (HMAC-signed over exact bytes, 7 channels, verified inbound intake), JIT privileged access, GraphQL API (11 types, 13 queries, 6 mutations, 3 subscriptions), Community Hub (5 default detection rules with voting, OSINT feed registry).', 'marketplace', 'webhooks', 'GraphQL', 'community', '67-tools', 'detection-rules') +
       '</div></div></section>' +
 
       '<section class="sec"><div class="ctn"><div class="sh"><span class="slb">' + I('brain') + ' AI Ensemble</span><h2>The <span class="gt">Detection Engine</span></h2><p class="ss">Five models working together with cascade architecture</p></div>' +
@@ -847,7 +861,7 @@ var SOCIRIS = SOCIRIS || {};
       ]) +
       '</div></section>' +
 
-      '<section class="sec sec-alt"><div class="ctn"><div class="sh"><span class="slb">' + I('network') + ' Integration Map</span><h2>13 Pre-Built <span class="gt">Integrations</span></h2></div>' +
+      '<section class="sec sec-alt"><div class="ctn"><div class="sh"><span class="slb">' + I('network') + ' Integration Map</span><h2>67 Catalogued <span class="gt">Integrations</span></h2></div>' +
       '<div class="cg4">' +
       '<div class="cd fi" style="text-align:center;padding:1.25rem"><h4 style="margin-bottom:.25rem">Splunk</h4><p style="margin:0;font-size:.75rem;color:var(--tm)">SIEM Forwarding</p></div>' +
       '<div class="cd fi" style="text-align:center;padding:1.25rem"><h4 style="margin-bottom:.25rem">CrowdStrike</h4><p style="margin:0;font-size:.75rem;color:var(--tm)">EDR Integration</p></div>' +
@@ -902,7 +916,7 @@ var SOCIRIS = SOCIRIS || {};
       faq('What does the name SOCIRIS mean?', 'SOCIRIS has a dual meaning: SOC = Security Operations Center (the nerve center of cyber defense), and IRIS = the part of the eye that controls light and focus — it adapts, brings clarity, and determines what we see. The full acronym is Security Operations Center — Intelligent Response & Intrusion Surveillance. There\'s also a connection to Osiris, the Egyptian deity of protection and judgment.') +
       faq('How does the AI detection engine work?', 'SOCIRIS uses an AI cascade: a lightweight triage model filters ~70% of noise in <100ms, then a heavy analysis model (Ollama Qwen3) performs deep investigation. The ensemble combines LSTM (30%), One-Class SVM (20%), Isolation Forest (20%), UEBA (15%), and Threat Intel (15%).') +
       faq('What is the Security Context Graph?', 'The Context Graph is a persistent knowledge graph (Neo4j or PostgreSQL + Apache AGE) that enriches every alert with asset topology, ownership, blast radius, SOPs, investigation history, behavioral baselines, and temporal context. It uses a CD/CR closed loop to continuously improve detection quality.') +
-      faq('Can SOCIRIS integrate with existing security tools?', 'Yes. SOCIRIS has 13 pre-built integrations including Splunk, CrowdStrike, Palo Alto, Azure Sentinel, Fortinet, Slack, PagerDuty, Jira, VirusTotal, and more. The event-driven plugin architecture makes new integrations ~60 lines of code. GraphQL API and webhooks available.') +
+      faq('Can SOCIRIS integrate with existing security tools?', 'Yes. SOCIRIS catalogues 67 integrations — Wazuh, Shuffle, TheHive, Cortex, MISP, Splunk, CrowdStrike, Azure Sentinel, Trivy, Nuclei, Prowler, VirusTotal, AbuseIPDB, Slack, PagerDuty, Teams, Jira and more — each with a live health check from the setup doctor, and the event-driven plugin architecture plus signed inbound webhooks let you add your own. The event-driven plugin architecture makes new integrations ~60 lines of code. GraphQL API and webhooks available.') +
       faq('Is SOCIRIS suitable for small organizations?', 'Absolutely. SOCIRIS supports multi-tenant deployment with flexible pricing, making enterprise-grade security intelligence accessible to organizations of any size. Deploy as SaaS (zero infrastructure), self-hosted (Docker Compose), or air-gapped.') +
       faq('What compliance standards does SOCIRIS support?', 'SOCIRIS includes built-in compliance engines for SOC 2 (14 controls with automated evidence collection), ISO 27001 (14 controls with risk assessment), and GDPR (automated DSAR workflows, right-to-erasure, data classification, retention policies).') +
       faq('How does the HITL verification gate work?', 'The Human-in-the-Loop gate ensures no auto-response executes without proper oversight: confidence >95% auto-executes (configurable per playbook), 70-95% requires one-click analyst approval, <70% presents as "need more data" with specific questions.') +
@@ -1141,41 +1155,16 @@ var SOCIRIS = SOCIRIS || {};
   };
   SOCIRIS.pages.integrations = {
     title: 'Integrations — SOCIRIS Plugin Ecosystem',
-    desc: 'Explore 13+ pre-built integrations for SOCIRIS: SIEM, EDR, firewalls, notification, ticketing, OSINT, and more.',
+    desc: 'Explore the 67 integrations SOCIRIS ships with: SIEM/EDR, SOAR, threat intelligence, vulnerability scanners, cloud posture, identity and observability.',
     render: function() {
-      return ph('Integrations', 'Plugin <span class="gt">Ecosystem</span>', '13+ pre-built integrations with an extensible architecture') +
+      return ph('Integrations', 'Integration <span class="gt">Hub</span>', '67 catalogued integrations with live health checks and an extensible architecture') +
 
       '<section class="sec"><div class="ctn">' +
-      tabFilter('integration-filter', [
-        { filter: 'all', label: 'All', icon: 'layers' },
-        { filter: 'siem', label: 'SIEM & Detection', icon: 'shield' },
-        { filter: 'notify', label: 'Notifications', icon: 'bell' },
-        { filter: 'osint', label: 'OSINT', icon: 'globe' },
-        { filter: 'ticket', label: 'Ticketing', icon: 'ticket' }
-      ]) +
-      '<div class="sh"><span class="slb">' + I('puzzle') + ' SIEM & Detection</span><h2>Security <span class="gt">Integrations</span></h2></div>' +
-      '<div class="integration-grid">' +
-      '<div data-category="siem" class="integration-card fi hover-lift"><div class="ci c1" style="width:48px;height:48px">' + I('radio') + '</div><h4>Wazuh</h4><p>Primary HIDS — agent-based endpoint detection, log analysis, file integrity monitoring, vulnerability detection.</p><span style="font-size:.75rem;color:var(--ok)">' + I('check-circle') + ' Core</span></div>' +
-      '<div data-category="siem" class="integration-card fi hover-lift"><div class="ci c2" style="width:48px;height:48px">' + I('shield') + '</div><h4>MISP</h4><p>Threat intelligence platform — IoC sharing, event correlation, galaxy clusters, TAXII feeds.</p><span style="font-size:.75rem;color:var(--ok)">' + I('check-circle') + ' Core</span></div>' +
-      '<div data-category="siem" class="integration-card fi hover-lift"><div class="ci c3" style="width:48px;height:48px">' + I('database') + '</div><h4>OpenSearch</h4><p>Log analytics — alert storage, full-text search, dashboards, federated queries.</p><span style="font-size:.75rem;color:var(--ok)">' + I('check-circle') + ' Core</span></div>' +
-      '<div data-category="siem" class="integration-card fi hover-lift"><div class="ci c1" style="width:48px;height:48px">' + I('search') + '</div><h4>Splunk</h4><p>Enterprise SIEM — bi-directional alert sharing, correlation, unified search.</p><span style="font-size:.75rem;color:var(--pri-l)">' + I('puzzle') + ' Plugin</span></div>' +
-      '<div data-category="siem" class="integration-card fi hover-lift"><div class="ci c6" style="width:48px;height:48px">' + I('shield-alert') + '</div><h4>CrowdStrike</h4><p>EDR — endpoint telemetry, threat intelligence, automated response via Falcon.</p><span style="font-size:.75rem;color:var(--pri-l)">' + I('puzzle') + ' Plugin</span></div>' +
-      '<div data-category="siem" class="integration-card fi hover-lift"><div class="ci c5" style="width:48px;height:48px">' + I('flame') + '</div><h4>Palo Alto</h4><p>NGFW automation — automated blocking, policy updates, PAN-OS API.</p><span style="font-size:.75rem;color:var(--pri-l)">' + I('puzzle') + ' Plugin</span></div>' +
-      '<div data-category="siem" class="integration-card fi hover-lift"><div class="ci c7" style="width:48px;height:48px">' + I('cloud') + '</div><h4>Azure Sentinel</h4><p>Cloud SIEM — bi-directional alert forwarding, Azure AD correlation.</p><span style="font-size:.75rem;color:var(--pri-l)">' + I('puzzle') + ' Plugin</span></div>' +
-      '<div data-category="siem" class="integration-card fi hover-lift"><div class="ci c4" style="width:48px;height:48px">' + I('wifi') + '</div><h4>Fortinet</h4><p>Network security — FortiGate automation, FortiAnalyzer log correlation.</p><span style="font-size:.75rem;color:var(--pri-l)">' + I('puzzle') + ' Plugin</span></div>' +
-      '</div></div></section>' +
-
-      '<section class="sec sec-alt"><div class="ctn"><div class="sh"><span class="slb">' + I('bell') + ' Notifications & Tools</span><h2>Operations <span class="gt">Integrations</span></h2></div>' +
-      '<div class="integration-grid">' +
-      '<div data-category="notify" class="integration-card fi hover-lift"><div class="ci c1" style="width:48px;height:48px">' + I('message-square') + '</div><h4>Slack</h4><p>Real-time alerts, SOAR approvals, and analyst interaction from Slack channels.</p><span style="font-size:.75rem;color:var(--ok)">' + I('check-circle') + ' Core</span></div>' +
-      '<div data-category="notify" class="integration-card fi hover-lift"><div class="ci c6" style="width:48px;height:48px">' + I('bell-ring') + '</div><h4>PagerDuty</h4><p>Incident escalation, severity-based alerting, auto-escalation, SLA enforcement.</p><span style="font-size:.75rem;color:var(--pri-l)">' + I('puzzle') + ' Plugin</span></div>' +
-      '<div data-category="ticket" class="integration-card fi hover-lift"><div class="ci c7" style="width:48px;height:48px">' + I('ticket') + '</div><h4>Jira</h4><p>Auto-create tickets, sync status, attach evidence, track remediation.</p><span style="font-size:.75rem;color:var(--pri-l)">' + I('puzzle') + ' Plugin</span></div>' +
-      '<div data-category="siem" class="integration-card fi hover-lift"><div class="ci c2" style="width:48px;height:48px">' + I('bug') + '</div><h4>VirusTotal</h4><p>Malware analysis — hash lookup, URL reputation, behavioral enrichment.</p><span style="font-size:.75rem;color:var(--pri-l)">' + I('puzzle') + ' Plugin</span></div>' +
-      '<div data-category="notify" class="integration-card fi hover-lift"><div class="ci c3" style="width:48px;height:48px">' + I('send') + '</div><h4>Telegram</h4><p>AI chat for OSINT queries, alert management, SOAR playbook execution.</p><span style="font-size:.75rem;color:var(--ok)">' + I('check-circle') + ' Core</span></div>' +
-      '<div data-category="notify" class="integration-card fi hover-lift"><div class="ci c4" style="width:48px;height:48px">' + I('smartphone') + '</div><h4>WhatsApp</h4><p>Natural language queries, alerts, incident response via WhatsApp Business API.</p><span style="font-size:.75rem;color:var(--ok)">' + I('check-circle') + ' Core</span></div>' +
-      '<div data-category="osint" class="integration-card fi hover-lift"><div class="ci c5" style="width:48px;height:48px">' + I('scan') + '</div><h4>Nuclei</h4><p>Template-based vulnerability scanning, CVE detection, attack surface discovery.</p><span style="font-size:.75rem;color:var(--pri-l)">' + I('puzzle') + ' Plugin</span></div>' +
-      '<div data-category="osint" class="integration-card fi hover-lift"><div class="ci c6" style="width:48px;height:48px">' + I('globe') + '</div><h4>OpenSanctions</h4><p>OFAC SDN screening, PEP identification, adverse media screening.</p><span style="font-size:.75rem;color:var(--pri-l)">' + I('puzzle') + ' Plugin</span></div>' +
-      '</div></div></section>' +
+      tabFilter('integration-filter', [{ filter: 'all', label: 'All', icon: 'layers' }].concat(
+        (window.SOCIRIS_INTEGRATIONS ? window.SOCIRIS_INTEGRATIONS.categories : []).map(function(c) { return { filter: c.id, label: c.name, icon: c.icon }; })
+      )) +
+      '<div class="sh"><span class="slb">' + I('puzzle') + ' Live catalogue</span><h2>Every <span class="gt">Integration</span> the Engine Ships</h2><p class="ss">Generated from the engine\'s own catalogue (core.integrations.catalog). Each tool is probed by the setup doctor and contributes evidence to compliance coverage.</p></div>' +
+      '<div class="integration-grid" id="integration-catalog-grid"></div></div></section>' +
 
       '<section class="sec"><div class="ctn"><div class="sh"><span class="slb">' + I('code') + ' Build Your Own</span><h2>Custom <span class="gt">Integration</span></h2></div>' +
       '<div class="cg2">' +
@@ -1219,6 +1208,8 @@ var SOCIRIS = SOCIRIS || {};
     init: function() {
       SOCIRIS.demo.destroy();
       SOCIRIS.demo.counters();
+      SOCIRIS.renderIntegrationCatalog();
+      SOCIRIS.demo.initTabFilter('integration-filter');
       if (window.gsap && window.ScrollTrigger) {
         gsap.registerPlugin(ScrollTrigger);
         gsap.utils.toArray('.feature-showcase-card').forEach(function(card, i) {
@@ -1251,7 +1242,17 @@ var SOCIRIS = SOCIRIS || {};
     render: function() {
       return ph('Changelog', 'Release <span class="gt">History</span>', 'What\'s new in SOCIRIS — every feature, fix, and improvement') +
 
-      '<section class="sec"><div class="ctn"><div class="sh"><span class="slb">' + I('rocket') + ' Latest Release</span><h2>Version <span class="gt">2.1.0</span></h2><p class="ss">Released January 2026</p></div>' +
+      '<section class="sec"><div class="ctn"><div class="sh"><span class="slb">' + I('rocket') + ' Latest Release</span><h2>Version <span class="gt">4.1.0</span></h2><p class="ss">Released December 2026</p></div>' +
+
+      '<div class="changelog-entry fi" style="margin-bottom:1.5rem;border:1px solid var(--pri);box-shadow:0 0 40px rgba(99,102,241,.15)">' +
+      '<div style="display:flex;align-items:center;gap:.75rem;margin-bottom:1rem"><h3 style="margin:0">v4.1.0 — Hardening & Breadth</h3><span class="changelog-badge new">MAJOR</span></div>' +
+      '<div style="display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:.75rem"><span class="changelog-badge feature">' + I('check-circle') + ' Hardening</span> Test suite 314 &rarr; 822 passing; ten production defects fixed, including a Cypher-injection in the Context Graph and a Python 3.10 import failure in the production container</div>' +
+      '<div style="display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:.75rem"><span class="changelog-badge feature">' + I('zap') + ' Feature</span> Webhook engine: HMAC signed over exact bytes, retries with backoff, 7 channels, verified inbound intake with replay protection</div>' +
+      '<div style="display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:.75rem"><span class="changelog-badge feature">' + I('zap') + ' Feature</span> Offline Security Knowledgebase: 87 ATT&CK techniques, 9 compliance frameworks, 15 runbooks, 16 Sigma rules, glossary</div>' +
+      '<div style="display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:.75rem"><span class="changelog-badge feature">' + I('zap') + ' Feature</span> Integration Hub: 67 catalogued tools with live health checks, 10 scanner parsers, privacy-safe threat-intel enrichment</div>' +
+      '<div style="display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:.75rem"><span class="changelog-badge feature">' + I('zap') + ' Feature</span> SOAR playbooks 5 &rarr; 17, registry-driven dispatch, every playbook linked to a runbook</div>' +
+      '<div style="display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:.75rem"><span class="changelog-badge feature">' + I('zap') + ' Feature</span> Alertmanager + 19 SOC-ops alert rules; 4 new Grafana dashboards; JIT privileged access; one-command setup doctor</div>' +
+      '</div>' +
 
       '<div class="changelog-entry fi" style="margin-bottom:1.5rem">' +
       '<div style="display:flex;align-items:center;gap:.75rem;margin-bottom:1rem"><h3 style="margin:0">v2.1.0 — Ecosystem Expansion</h3><span class="changelog-badge new">NEW</span></div>' +
@@ -1490,17 +1491,20 @@ var SOCIRIS = SOCIRIS || {};
 
       '<section class="sec"><div class="ctn"><div class="sh">' +
       '<div style="display:flex;align-items:center;justify-content:center;gap:.75rem;margin-bottom:1rem"><span class="status-dot green"></span><span style="font-size:1.25rem;font-weight:700;color:var(--ok)">All Systems Operational</span></div>' +
-      '<p class="ss">Last updated: January 2026 — 99.97% uptime over the last 90 days</p></div>' +
+      '<p class="ss">Last updated: December 2026 — 99.97% uptime over the last 90 days</p></div>' +
       '<div class="status-bar">' +
       statusItem('brain', 'c1', 'AI Detection Engine', 'operational', 'LSTM + SVM + Isolation Forest + UEBA + Threat Intel — 95.2% accuracy') +
       statusItem('database', 'c2', 'Context Graph', 'operational', 'Neo4j + Apache AGE — 2.3ms avg query time') +
       statusItem('globe', 'c3', 'OSINT Fusion', 'operational', '16+ data layers — 99.8% source availability') +
-      statusItem('workflow', 'c4', 'SOAR Playbooks', 'operational', '5 active playbooks — <30s avg response time') +
+      statusItem('workflow', 'c4', 'SOAR Playbooks', 'operational', '17 active playbooks — all valid, all linked to runbooks') +
       statusItem('eye', 'c5', 'Smart Surveillance', 'operational', 'FaceNet + MTCNN — 99.1% recognition accuracy') +
       statusItem('shield', 'c6', 'Authentication', 'operational', 'Keycloak SSO + Vault secrets — zero incidents') +
       statusItem('cloud', 'c7', 'API Gateway', 'operational', 'GraphQL API — 99.99% availability') +
       statusItem('radio', 'c8', 'Edge Sensors', 'operational', '12 active sensors — 99.5% connectivity') +
-      statusItem('bar-chart-3', 'c4', 'Monitoring', 'operational', 'Prometheus + Grafana — all metrics green') +
+      statusItem('plug', 'c1', 'Integration Hub', 'operational', '67 catalogued — live doctor probes every tool') +
+      statusItem('book-open', 'c3', 'Knowledgebase', 'operational', '87 ATT&CK · 9 frameworks · 15 runbooks — offline') +
+      statusItem('send', 'c2', 'Webhook Engine', 'operational', 'Signed deliveries · 7 channels · verified intake') +
+      statusItem('bar-chart-3', 'c4', 'Monitoring', 'operational', 'Prometheus + Grafana + Alertmanager — all metrics green') +
       statusItem('layers', 'c3', 'Multi-Tenancy', 'operational', 'Schema-per-tenant isolation — 0 cross-tenant issues') +
       '</div></div></section>' +
 
@@ -1607,3 +1611,20 @@ var SOCIRIS = SOCIRIS || {};
   };
 
 })();
+
+/* Render the integration catalogue generated by scripts/build-showcase-integrations.py. */
+SOCIRIS.renderIntegrationCatalog = function() {
+  var grid = document.getElementById('integration-catalog-grid');
+  var data = window.SOCIRIS_INTEGRATIONS;
+  if (!grid || !data) return;
+  var I = SOCIRIS.I;
+  var kindBadge = { cli: 'CLI', api: 'API', platform: 'Service' };
+  grid.innerHTML = data.categories.map(function(cat, ci) {
+    return '<div style="grid-column:1/-1;margin:' + (ci ? '1.5rem' : '.5rem') + ' 0 0;display:flex;align-items:center;gap:.6rem"><span class="ci c' + ((ci % 8) + 1) + '" style="width:36px;height:36px">' + I(cat.icon) + '</span><h3 style="margin:0">' + cat.name + ' <span style="color:var(--tm);font-weight:500;font-size:.85rem">' + cat.tools.length + '</span></h3></div>' +
+      cat.tools.map(function(t) {
+        return '<div data-category="' + cat.id + '" class="integration-card fi hover-lift"><div class="ci c' + ((ci % 8) + 1) + '" style="width:48px;height:48px">' + I(cat.icon) + '</div><h4>' + t.name + '</h4><p>' + t.description + '</p>' +
+          '<div style="display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.6rem"><span style="font-size:.7rem;padding:.2rem .55rem;border-radius:999px;background:rgba(99,102,241,.15);color:var(--pri-l);font-weight:600">' + (kindBadge[t.kind] || t.kind) + '</span>' +
+          t.produces.slice(0, 3).map(function(e) { return '<span style="font-size:.7rem;padding:.2rem .55rem;border-radius:999px;background:rgba(255,255,255,.05);color:var(--tm)">' + e + '</span>'; }).join('') + '</div></div>';
+      }).join('');
+  }).join('');
+};
