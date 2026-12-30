@@ -430,7 +430,8 @@ window.SOCIRIS_INTEGRATIONS = {
           "description": "IaC scanning for Terraform, CloudFormation, Kubernetes and more.",
           "produces": [
             "IaC / configuration scans",
-            "Cloud posture findings"
+            "Cloud posture findings",
+            "Compliance reports"
           ]
         },
         {
