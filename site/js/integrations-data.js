@@ -771,6 +771,20 @@ window.SOCIRIS_PLAYBOOKS = [
     "steps": 11
   },
   {
+    "id": "c2_beaconing_response",
+    "name": "C2 Beaconing Response",
+    "severity": "high",
+    "hitl": false,
+    "runbook": "Periodic C2 beacon detected",
+    "mitre": [
+      "T1071.001",
+      "T1571",
+      "T1090",
+      "T1105"
+    ],
+    "steps": 11
+  },
+  {
     "id": "cloud_posture_remediate",
     "name": "Cloud Posture Remediation",
     "severity": "high",
@@ -794,6 +808,32 @@ window.SOCIRIS_PLAYBOOKS = [
       "T1048.003"
     ],
     "steps": 11
+  },
+  {
+    "id": "impossible_travel_response",
+    "name": "Impossible Travel Response",
+    "severity": "high",
+    "hitl": true,
+    "runbook": "Impossible travel",
+    "mitre": [
+      "T1078",
+      "T1078.002",
+      "T1133"
+    ],
+    "steps": 11
+  },
+  {
+    "id": "kev_exploit_window",
+    "name": "Exploit Window: KEV Entry Affects Us",
+    "severity": "high",
+    "hitl": false,
+    "runbook": "Exploited vulnerability in the catalogue affects us",
+    "mitre": [
+      "T1588.006",
+      "T1203",
+      "T1190"
+    ],
+    "steps": 10
   },
   {
     "id": "mfa_fatigue_response",
