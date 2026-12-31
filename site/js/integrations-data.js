@@ -650,6 +650,20 @@ window.SOCIRIS_INTEGRATIONS = {
 };
 window.SOCIRIS_PLAYBOOKS = [
   {
+    "id": "cloud_iam_abuse_response",
+    "name": "Cloud IAM Abuse Response",
+    "severity": "critical",
+    "hitl": true,
+    "runbook": "Cloud IAM abuse",
+    "mitre": [
+      "T1078.004",
+      "T1098.001",
+      "T1562.008",
+      "T1484"
+    ],
+    "steps": 11
+  },
+  {
     "id": "credential_compromise_response",
     "name": "Account Compromise Response",
     "severity": "critical",
@@ -690,6 +704,19 @@ window.SOCIRIS_PLAYBOOKS = [
       "T1570"
     ],
     "steps": 11
+  },
+  {
+    "id": "log_tampering_response",
+    "name": "Log Tampering Response",
+    "severity": "critical",
+    "hitl": false,
+    "runbook": "Log tampering or history clearing",
+    "mitre": [
+      "T1070.002",
+      "T1070.003",
+      "T1562.008"
+    ],
+    "steps": 10
   },
   {
     "id": "malware_detection",
@@ -754,6 +781,33 @@ window.SOCIRIS_PLAYBOOKS = [
       "T1098"
     ],
     "steps": 11
+  },
+  {
+    "id": "dns_tunneling_response",
+    "name": "DNS Tunneling Response",
+    "severity": "high",
+    "hitl": false,
+    "runbook": "Suspected DNS tunneling",
+    "mitre": [
+      "T1071.004",
+      "T1572",
+      "T1048.003"
+    ],
+    "steps": 11
+  },
+  {
+    "id": "mfa_fatigue_response",
+    "name": "MFA Fatigue (Push Bombing) Response",
+    "severity": "high",
+    "hitl": true,
+    "runbook": "MFA fatigue (push bombing)",
+    "mitre": [
+      "T1621",
+      "T1110",
+      "T1078",
+      "T1098"
+    ],
+    "steps": 10
   },
   {
     "id": "persistence_removal",
@@ -828,6 +882,19 @@ window.SOCIRIS_PLAYBOOKS = [
     "steps": 15
   },
   {
+    "id": "data_staging_response",
+    "name": "Data Staging Response",
+    "severity": "medium",
+    "hitl": true,
+    "runbook": "Data staging before exfiltration",
+    "mitre": [
+      "T1560.001",
+      "T1567",
+      "T1048"
+    ],
+    "steps": 9
+  },
+  {
     "id": "geofence_violation_response",
     "name": "Asset Geofence Violation Response",
     "severity": "medium",
@@ -846,6 +913,19 @@ window.SOCIRIS_PLAYBOOKS = [
       "T1078",
       "T1114",
       "T1005"
+    ],
+    "steps": 10
+  },
+  {
+    "id": "ssh_access_response",
+    "name": "Suspicious SSH Access Response",
+    "severity": "medium",
+    "hitl": true,
+    "runbook": "Suspicious SSH access",
+    "mitre": [
+      "T1021.004",
+      "T1110.001",
+      "T1078"
     ],
     "steps": 10
   },
